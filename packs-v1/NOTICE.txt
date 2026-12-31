@@ -1,0 +1,2 @@
+voice.zip contains the unmodified Vosk small Russian model 0.22 from Alpha Cephei. Apache License 2.0, see LICENSE-2.0.txt.
+https://alphacephei.com/vosk/models
